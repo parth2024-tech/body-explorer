@@ -1,26 +1,8 @@
 {
-  "lastUploadDate": "2026-12-08",
+  "lastUploadDate": "2026-12-09",
   "frequency": "once_daily",
-  "totalUploads": 34,
+  "totalUploads": 35,
   "history": [
-    {
-      "date": "2026-11-09",
-      "summary": {
-        "facts": 3,
-        "foodLabels": 0,
-        "greyMarket": 0,
-        "insights": 0,
-        "myths": 0,
-        "diseases": 0,
-        "remedies": 0,
-        "hacks": 0,
-        "bodyMarvels": 0,
-        "sensoryFacts": 0,
-        "qaEntries": 0,
-        "foodSynergies": 0,
-        "drugWarnings": 0
-      }
-    },
     {
       "date": "2026-11-10",
       "summary": {
@@ -527,6 +509,24 @@
     },
     {
       "date": "2026-12-08",
+      "summary": {
+        "facts": 0,
+        "foodLabels": 0,
+        "greyMarket": 0,
+        "insights": 0,
+        "myths": 0,
+        "diseases": 0,
+        "remedies": 0,
+        "hacks": 0,
+        "bodyMarvels": 0,
+        "sensoryFacts": 0,
+        "qaEntries": 0,
+        "foodSynergies": 0,
+        "drugWarnings": 0
+      }
+    },
+    {
+      "date": "2026-12-09",
       "summary": {
         "facts": 0,
         "foodLabels": 0,
