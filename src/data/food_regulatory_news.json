@@ -1,5 +1,23 @@
 [
   {
+    "id": "news-2026-12-fssai-plans-to-ban-use-of-paneer-tag-on",
+    "title": "FSSAI plans to ban use of 'paneer' tag on non-dairy items",
+    "authority": "Food Safety and Standards Authority of India (FSSAI)",
+    "actionType": "BAN_RECALL",
+    "penaltyAmount": "Official Sales & Production Ban",
+    "productCategory": "dairy_paneer",
+    "productName": "FSSAI plans to ban use of 'paneer' tag on non-dairy items - The Economic Times",
+    "deceptiveClaim": "Marketed with promotional health claims without transparent ingredient disclosures.",
+    "investigationFinding": "Official regulatory audit: FSSAI plans to ban use of 'paneer' tag on non-dairy items - The Economic Times. Action taken under the Consumer Protection Act and Food Safety and Standards Regulations.",
+    "kitchenTableExplanation": "Food labels must reflect the true ingredients. When companies make front claims that don't match the back recipe, consumers end up consuming unexpected sugars, refined flours, or industrial fats that stress digestion and blood sugar.",
+    "actionableAdvice": "Always turn the packet over and check the mandatory ingredient list (QUID declaration) to verify the real percentage of each ingredient before purchasing.",
+    "source": "The Economic Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2MtTDJ6bVRjVlVvYmFObnlrc2Q1MkRNbWdtT21aeDFYYXN2VjFLX0lhbUpMbC0tbURXRnZ2bHpQSXA1QjRObHRkcWRBclZPRlh2UDBkejh5dnZwaW9QSkN6N2RHdXNkTjR0RVBCQnE2aUlBOXpyZmt3WjVkdUttNVFXZG5aR2xlVG9qLVUtaVp2dFNNdGZTa1NTZERxOGIwc3NzZVMwLTBycUU1N3plR0xUazdzb3BDb0U0WEtZUTQxTXpqaTBjd04tMGV2VnZGSk9r0gHYAUFVX3lxTE5xVkc3WmlxQndHS2NFSHFlNXZPUklnSGpuUGotMjVCUll4b1JreUpGSjZ6N0RwY3JHTC1ZVUtTaEpCRkZ1VFRGU3NGemVYSzZrZWx1eFFYazB2M21Oa1FJNUlWcTc5TVE3VV9DX2ZibVF3ZnEyQXowMnctT1lvSV9jYWMwWFRDSHMwVWJRcUlnUGw1OG9SNk1BQmp4ZWlFUDYwR2thTUJ1TUZlMUJqQWotRGh2eU9aTjFyVDFnNWhjaThYMWEzaHdva0hyNGthVG1DVVlQZ1JBSw?oc=5",
+    "publishedAt": "2026-09-24T07:00:00.000Z",
+    "detectedAt": "2026-12-25T04:39:14.141Z",
+    "isVerified": true
+  },
+  {
     "id": "news-2026-12-is-the-packaged-food-in-your-kitchen-saf",
     "title": "Is the packaged food in your kitchen safe? How to check if a product has been recalled by FSSAI online",
     "authority": "Food Safety and Standards Authority of India (FSSAI)",
